@@ -1,23 +1,20 @@
-# QR Generator in C++
+# 🔎 Metadata Automation Tool - C++
 
-Pequeña herramienta desarrollada en C++ que permite generar códigos QR a partir de un enlace proporcionado por el usuario. 
+Herramienta desarrollada en C++ para automatizar la extracción de metadatos utilizando `exiftool` en Kali Linux.
 
-El programa solicita un link (por ejemplo, una canción de YouTube) y automáticamente genera una imagen PNG con el código QR correspondiente utilizando la herramienta `qrencode` en sistemas Linux.
+## 📌 Descripción
 
-## 🚀 Características
+Este proyecto permite analizar archivos de imagen y generar automáticamente un reporte con la información metadata contenida en el archivo (EXIF, GPS, modelo de dispositivo, fechas, etc.).
 
-- Generación automática de códigos QR
-- Compatible con enlaces de YouTube u otras URLs
-- Genera archivo PNG listo para compartir
-- Implementado en C++ usando ejecución de comandos del sistema
+Está orientado a prácticas de análisis forense digital y automatización básica en entornos de ciberseguridad.
 
-## 🛠 Requisitos
+## ⚙️ Tecnologías utilizadas
 
-- g++
-- qrencode
-- Linux (probado en Kali Linux)
+- C++
+- Kali Linux
+- ExifTool
+- Git
 
-Instalar dependencia:
+## 🚀 Funcionamiento
 
-```bash
-sudo apt install qrencode
+El programa solicita el nombre del archivo a analizar y ejecuta automáticamente:
